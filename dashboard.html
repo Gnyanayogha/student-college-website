@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Academic Portal Dashboard | Kongu Engineering College</title>
+    <meta name="description" content="Verified student and faculty academic dashboard for Kongu Engineering College." />
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="stylesheet" href="/css/auth.css" />
+  </head>
+  <body>
+    <!-- Top Notice Bar -->
+    <div class="top-notice-bar">
+      <div class="notice-inner">
+        <div class="notice-ticker">
+          <span class="notice-tag">Portal</span>
+          <span class="notice-text">Kongu Engineering College • Academic ERP Session Active</span>
+        </div>
+        <div class="notice-links">
+          <a href="/index.html">Campus Portal</a>
+          <span>•</span>
+          <span id="system-time">Semester VI - Academic Year 2026</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Header -->
+    <header class="main-header">
+      <div class="header-container">
+        <a href="/index.html" class="college-brand">
+          <div class="college-crest-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+              <path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"></path>
+            </svg>
+          </div>
+          <div class="college-titles">
+            <h1>KONGU ENGINEERING COLLEGE</h1>
+            <div class="sub-text">Autonomous Institution • Affiliated to Anna University</div>
+          </div>
+        </a>
+
+        <div class="header-actions">
+          <button id="btn-logout" class="btn-nav-outline" style="border-color: #dc2626; color: #dc2626;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" y1="12" x2="9" y2="12"></line></svg>
+            Sign Out
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Dashboard Container -->
+    <main class="dashboard-wrapper">
+      <!-- Profile Welcome Header -->
+      <section class="dashboard-header">
+        <div class="student-profile">
+          <div class="profile-avatar" id="user-avatar">KC</div>
+          <div class="profile-info">
+            <h2 id="user-full-name">Student Account</h2>
+            <div class="profile-tags">
+              <span class="tag-badge" id="user-id-code">KEC-XXXX</span>
+              <span class="tag-badge tag-verified">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" style="display:inline-block; vertical-align:middle; margin-right:3px;"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Email Verified
+              </span>
+              <span class="tag-badge" id="user-email">email@kongu.edu</span>
+              <span class="tag-badge">Member Since: <span id="user-created-date">Recently</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <a href="/index.html" class="btn-nav-solid" style="background: var(--kec-gold); color: var(--kec-navy-dark); border-color: var(--kec-gold);">
+            Visit College Homepage
+          </a>
+        </div>
+      </section>
+
+      <!-- Dashboard Cards Grid -->
+      <div class="dashboard-grid">
+        <!-- Left Column: Academic Records & Courses -->
+        <div class="dash-col-left">
+          <!-- Course Enrollment -->
+          <div class="dash-card">
+            <div class="dash-card-header">
+              <div class="dash-card-title">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"></path><path d="M6 6h10"></path><path d="M6 10h10"></path></svg>
+                Enrolled Academic Courses & Assessments
+              </div>
+              <span style="font-size: 12px; font-weight: 700; color: var(--kec-navy);">Regulation 2022 (CBCS)</span>
+            </div>
+
+            <table class="academic-table">
+              <thead>
+                <tr>
+                  <th>Course Code</th>
+                  <th>Course Name</th>
+                  <th>Credits</th>
+                  <th>Internal Mark</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>22CST61</strong></td>
+                  <td>Advanced Web Technologies & Frameworks</td>
+                  <td>4.0</td>
+                  <td>48 / 50</td>
+                  <td><span style="color: var(--kec-success); font-weight: 700;">Completed</span></td>
+                </tr>
+                <tr>
+                  <td><strong>22CST62</strong></td>
+                  <td>Cloud Architecture & Microservices</td>
+                  <td>3.0</td>
+                  <td>46 / 50</td>
+                  <td><span style="color: var(--kec-success); font-weight: 700;">Completed</span></td>
+                </tr>
+                <tr>
+                  <td><strong>22CST63</strong></td>
+                  <td>Cryptography & Information Security</td>
+                  <td>3.0</td>
+                  <td>47 / 50</td>
+                  <td><span style="color: var(--kec-success); font-weight: 700;">Completed</span></td>
+                </tr>
+                <tr>
+                  <td><strong>22CSP61</strong></td>
+                  <td>Full-Stack Engineering Laboratory</td>
+                  <td>2.0</td>
+                  <td>50 / 50</td>
+                  <td><span style="color: var(--kec-success); font-weight: 700;">Completed</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Academic Circulars -->
+          <div class="dash-card">
+            <div class="dash-card-header">
+              <div class="dash-card-title">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+                Office of the Controller of Examinations Circulars
+              </div>
+            </div>
+            <ul style="list-style: none; display: flex; flex-direction: column; gap: 12px; font-size: 14px;">
+              <li style="padding: 10px 14px; background: var(--kec-slate-50); border-radius: 6px; border-left: 4px solid var(--kec-navy);">
+                <strong>Autonomous End-Semester Examination Schedule:</strong> Time-table for Theory Examinations has been published in the portal.
+              </li>
+              <li style="padding: 10px 14px; background: var(--kec-slate-50); border-radius: 6px; border-left: 4px solid var(--kec-gold);">
+                <strong>Campus Placement Drive:</strong> Registrations open for upcoming tier-1 IT and core engineering campus recruiters.
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Right Column: Status Summary -->
+        <div class="dash-col-right">
+          <!-- Attendance Overview -->
+          <div class="dash-card">
+            <div class="dash-card-header">
+              <div class="dash-card-title">Attendance Tracking</div>
+            </div>
+            <div class="attendance-box">
+              <div class="attendance-pct">91.4%</div>
+              <div class="attendance-label">Eligible for End-Semester Examinations</div>
+            </div>
+            <div style="font-size: 13px; color: #64748b; line-height: 1.5;">
+              Minimum statutory requirement as per Anna University Autonomous norms is 75.0%.
+            </div>
+          </div>
+
+          <!-- Quick Actions -->
+          <div class="dash-card">
+            <div class="dash-card-header">
+              <div class="dash-card-title">Student Services</div>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 10px;">
+              <a href="/index.html" class="btn-secondary" style="font-size: 13px;">
+                🏛️ Main College Website
+              </a>
+              <a href="/forgot-password.html" class="btn-secondary" style="font-size: 13px;">
+                🔑 Update Password
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script type="module" src="/js/dashboard.js"></script>
+  </body>
+</html>

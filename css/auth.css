@@ -1,0 +1,932 @@
+/* ==========================================================================
+   Kongu Engineering College - Academic Authentication Stylesheet (auth.css)
+   Sleek Interface Design Theme
+   ========================================================================== */
+
+:root {
+  --kec-navy: #1E3A8A;
+  --kec-navy-light: #1E40AF;
+  --kec-navy-dark: #0F172A;
+  --kec-blue: #2563EB;
+  --kec-blue-light: #EFF6FF;
+  --kec-blue-border: #DBEAFE;
+  --kec-gold: #C59B27;
+  --kec-slate-50: #F8FAFC;
+  --kec-slate-100: #F1F5F9;
+  --kec-slate-200: #E2E8F0;
+  --kec-slate-300: #CBD5E1;
+  --kec-slate-400: #94A3B8;
+  --kec-slate-500: #64748B;
+  --kec-slate-600: #475569;
+  --kec-slate-700: #334155;
+  --kec-slate-800: #1E293B;
+  --kec-slate-900: #0F172A;
+  --kec-danger: #DC2626;
+  --kec-danger-light: #FEF2F2;
+  --kec-success: #16A34A;
+  --kec-success-light: #F0FDF4;
+  --kec-warning: #EA580C;
+  --kec-warning-light: #FFF7ED;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --shadow-card: 0 20px 25px -5px rgba(30, 58, 138, 0.08), 0 8px 10px -6px rgba(30, 58, 138, 0.04);
+  --shadow-lg: 0 25px 35px -5px rgba(30, 58, 138, 0.15), 0 10px 12px -6px rgba(30, 58, 138, 0.08);
+  --shadow-btn: 0 10px 25px -5px rgba(30, 58, 138, 0.25), 0 8px 10px -6px rgba(30, 58, 138, 0.15);
+  --font-family: 'Inter', 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--kec-slate-50);
+  background-image: radial-gradient(#CBD5E1 1.5px, transparent 1.5px);
+  background-size: 24px 24px;
+  color: var(--kec-slate-800);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ==========================================================================
+   Header Bar - Sleek Minimalist Topbar
+   ========================================================================== */
+.auth-topbar {
+  background: #FFFFFF;
+  border-bottom: 1px solid var(--kec-slate-200);
+  color: var(--kec-slate-900);
+  padding: 14px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+}
+
+.topbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.brand-crest {
+  width: 44px;
+  height: 44px;
+  background: var(--kec-navy);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 10px rgba(30, 58, 138, 0.25);
+  transition: transform 0.2s ease;
+}
+
+.topbar-brand:hover .brand-crest {
+  transform: scale(1.04);
+}
+
+.brand-crest svg {
+  width: 24px;
+  height: 24px;
+  color: #FFFFFF;
+}
+
+.brand-info h1 {
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: var(--kec-navy);
+  line-height: 1.2;
+}
+
+.brand-info p {
+  font-size: 10px;
+  color: var(--kec-slate-500);
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  font-weight: 600;
+  margin-top: 1px;
+}
+
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.naac-badge {
+  background: var(--kec-blue-light);
+  border: 1px solid var(--kec-blue-border);
+  color: var(--kec-navy);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 9999px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.topbar-link {
+  color: var(--kec-slate-600);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border-radius: 9999px;
+  border: 1px solid var(--kec-slate-200);
+  transition: all 0.15s ease;
+}
+
+.topbar-link:hover {
+  color: var(--kec-blue);
+  border-color: var(--kec-blue);
+  background: var(--kec-blue-light);
+}
+
+/* ==========================================================================
+   Main Content Layout
+   ========================================================================== */
+.auth-wrapper {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 20px;
+}
+
+/* ==========================================================================
+   Sleek Card Component
+   ========================================================================== */
+.auth-card {
+  width: 100%;
+  max-width: 480px;
+  background: rgba(255, 255, 255, 0.98);
+  backdrop-filter: blur(10px);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--kec-slate-200);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.auth-card:hover {
+  box-shadow: var(--shadow-lg);
+}
+
+.auth-card-wide {
+  max-width: 540px;
+}
+
+.card-header-accent {
+  height: 4px;
+  background: linear-gradient(90deg, #1E3A8A 0%, #2563EB 50%, #60A5FA 100%);
+}
+
+.card-header {
+  padding: 36px 36px 20px;
+  text-align: center;
+  border-bottom: 1px solid var(--kec-slate-100);
+}
+
+.card-icon {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 16px;
+  background: var(--kec-blue-light);
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--kec-blue);
+  border: 1px solid var(--kec-blue-border);
+  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.08);
+  transition: transform 0.2s ease;
+}
+
+.auth-card:hover .card-icon {
+  transform: scale(1.05);
+}
+
+.card-icon.gold {
+  background: var(--kec-blue-light);
+  border-color: var(--kec-blue-border);
+  color: var(--kec-blue);
+}
+
+.card-icon svg {
+  width: 30px;
+  height: 30px;
+}
+
+.card-title {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--kec-slate-900);
+  letter-spacing: -0.02em;
+  margin-bottom: 8px;
+}
+
+.card-subtitle {
+  font-size: 14px;
+  color: var(--kec-slate-500);
+  line-height: 1.5;
+}
+
+.card-body {
+  padding: 32px 36px 36px;
+}
+
+/* ==========================================================================
+   Form Groups & Controls
+   ========================================================================== */
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--kec-slate-700);
+  margin-bottom: 8px;
+}
+
+.form-label .required {
+  color: var(--kec-danger);
+  margin-left: 2px;
+}
+
+.input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-icon {
+  position: absolute;
+  left: 14px;
+  color: var(--kec-slate-400);
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.input-icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.form-input {
+  width: 100%;
+  padding: 13px 14px 13px 44px;
+  font-size: 14px;
+  font-family: inherit;
+  color: var(--kec-slate-900);
+  background-color: #FFFFFF;
+  border: 2px solid var(--kec-slate-200);
+  border-radius: 10px;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.form-input.no-icon {
+  padding-left: 14px;
+}
+
+.form-input:focus {
+  border-color: var(--kec-blue);
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+  background-color: #F0F7FF;
+}
+
+.form-input.error {
+  border-color: var(--kec-danger);
+  background-color: #FEF2F2;
+}
+
+.form-input.error:focus {
+  box-shadow: 0 0 0 4px rgba(220, 38, 38, 0.12);
+}
+
+.field-error {
+  font-size: 12px;
+  color: var(--kec-danger);
+  margin-top: 6px;
+  display: none;
+}
+
+.field-error.visible {
+  display: block;
+}
+
+/* Password Toggle Eye Button */
+.btn-toggle-password {
+  position: absolute;
+  right: 12px;
+  background: transparent;
+  border: none;
+  color: var(--kec-slate-400);
+  cursor: pointer;
+  padding: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  transition: color 0.15s ease;
+}
+
+.btn-toggle-password:hover {
+  color: var(--kec-navy);
+}
+
+.btn-toggle-password svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* Password Strength Indicator */
+.password-strength-container {
+  margin-top: 10px;
+}
+
+.strength-meter {
+  height: 5px;
+  background: var(--kec-slate-200);
+  border-radius: 9999px;
+  overflow: hidden;
+  margin-bottom: 6px;
+}
+
+.strength-bar {
+  height: 100%;
+  width: 0%;
+  border-radius: 9999px;
+  transition: width 0.3s ease, background-color 0.3s ease;
+}
+
+.strength-text {
+  font-size: 11px;
+  color: var(--kec-slate-500);
+  display: flex;
+  justify-content: space-between;
+  font-weight: 500;
+}
+
+/* Checkbox Row & Remember Me */
+.form-options-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+  font-size: 13px;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  color: var(--kec-slate-600);
+  user-select: none;
+  font-weight: 500;
+}
+
+.checkbox-label input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--kec-blue);
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.forgot-link {
+  color: var(--kec-blue);
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.forgot-link:hover {
+  color: var(--kec-navy-light);
+  text-decoration: underline;
+}
+
+/* ==========================================================================
+   Action Buttons - Sleek High-Contrast Design
+   ========================================================================== */
+.btn-primary {
+  width: 100%;
+  padding: 14px 24px;
+  background: var(--kec-navy);
+  color: #FFFFFF;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: all 0.2s ease;
+  box-shadow: var(--shadow-btn);
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: var(--kec-navy-light);
+  transform: translateY(-1px);
+  box-shadow: 0 14px 28px -5px rgba(30, 58, 138, 0.35);
+}
+
+.btn-primary:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.btn-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.btn-secondary {
+  width: 100%;
+  padding: 13px 20px;
+  background: #FFFFFF;
+  color: var(--kec-navy);
+  font-size: 14px;
+  font-weight: 600;
+  border: 2px solid var(--kec-slate-200);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: all 0.2s ease;
+  text-decoration: none;
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background: var(--kec-slate-50);
+  border-color: var(--kec-blue);
+  color: var(--kec-blue);
+}
+
+.btn-secondary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Loading Spinner inside buttons */
+.btn-spinner {
+  width: 18px;
+  height: 18px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  border-top-color: #FFFFFF;
+  animation: spin 0.8s linear infinite;
+  display: none;
+}
+
+.btn-spinner.dark {
+  border-color: rgba(30, 58, 138, 0.2);
+  border-top-color: var(--kec-navy);
+}
+
+.loading .btn-spinner {
+  display: inline-block;
+}
+
+.loading .btn-text {
+  opacity: 0.85;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Card Footer Links */
+.card-footer {
+  padding: 20px 36px;
+  background: var(--kec-slate-50);
+  border-top: 1px solid var(--kec-slate-200);
+  text-align: center;
+  font-size: 13px;
+  color: var(--kec-slate-500);
+}
+
+.card-footer a {
+  color: var(--kec-blue);
+  font-weight: 700;
+  text-decoration: none;
+  margin-left: 4px;
+  transition: color 0.15s ease;
+}
+
+.card-footer a:hover {
+  color: var(--kec-navy);
+  text-decoration: underline;
+}
+
+/* ==========================================================================
+   OTP Verification Specific Styling (6 Digit Sleek Input Boxes)
+   ========================================================================== */
+.otp-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 28px 0;
+}
+
+.otp-box-input {
+  width: 48px;
+  height: 56px;
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+  font-family: inherit;
+  color: var(--kec-navy);
+  background: #FFFFFF;
+  border: 2px solid var(--kec-slate-200);
+  border-radius: 10px;
+  outline: none;
+  transition: all 0.2s ease;
+  caret-color: var(--kec-blue);
+}
+
+.otp-box-input:focus {
+  outline: none;
+  border-color: var(--kec-blue);
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+  background-color: #F0F7FF;
+}
+
+.otp-box-input.filled {
+  border-color: var(--kec-blue);
+  background-color: #F0F7FF;
+  color: var(--kec-navy);
+}
+
+.otp-box-input.error {
+  border-color: var(--kec-danger);
+  background-color: var(--kec-danger-light);
+  color: var(--kec-danger);
+}
+
+/* Sleek Timer & Resend Status Box */
+.otp-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+  padding: 12px 16px;
+  background: var(--kec-blue-light);
+  border: 1px solid var(--kec-blue-border);
+  border-radius: 10px;
+  font-size: 13px;
+}
+
+.otp-timer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  color: #1D4ED8;
+}
+
+/* Pulsing blue live dot indicator */
+.otp-timer::before {
+  content: '';
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--kec-blue);
+  animation: pulseDot 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulseDot {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.3;
+    transform: scale(1.2);
+  }
+}
+
+.otp-timer svg {
+  display: none; /* Replaced by sleek pulsing dot */
+}
+
+.otp-timer.expired {
+  color: var(--kec-danger);
+}
+
+.otp-timer.expired::before {
+  background-color: var(--kec-danger);
+  animation: none;
+}
+
+.btn-resend-link {
+  background: none;
+  border: none;
+  color: var(--kec-blue);
+  font-weight: 700;
+  font-size: 13px;
+  cursor: pointer;
+  padding: 0;
+  text-decoration: none;
+  transition: all 0.15s ease;
+}
+
+.btn-resend-link:hover:not(:disabled) {
+  color: var(--kec-navy);
+  text-decoration: underline;
+}
+
+.btn-resend-link:disabled {
+  color: var(--kec-slate-400);
+  cursor: not-allowed;
+  text-decoration: none;
+}
+
+/* Sleek Alert Banners */
+.alert-banner {
+  padding: 12px 16px;
+  border-radius: 10px;
+  font-size: 13px;
+  margin-bottom: 20px;
+  display: none;
+  align-items: flex-start;
+  gap: 12px;
+  line-height: 1.45;
+}
+
+.alert-banner.visible {
+  display: flex;
+}
+
+.alert-banner.error {
+  background: var(--kec-danger-light);
+  border: 1px solid #FECACA;
+  color: #991B1B;
+}
+
+.alert-banner.success {
+  background: var(--kec-success-light);
+  border: 1px solid #BBF7D0;
+  color: #166534;
+}
+
+.alert-banner.warning {
+  background: var(--kec-warning-light);
+  border: 1px solid #FED7AA;
+  color: #9A3412;
+}
+
+.alert-banner.info {
+  background: var(--kec-blue-light);
+  border: 1px solid var(--kec-blue-border);
+  color: #1E40AF;
+}
+
+.alert-banner svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+/* Recipient Info Tag */
+.recipient-info {
+  background: var(--kec-slate-50);
+  border: 1px solid var(--kec-slate-200);
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin-bottom: 20px;
+  font-size: 13px;
+  color: var(--kec-slate-600);
+  text-align: center;
+}
+
+.recipient-email {
+  font-weight: 700;
+  color: var(--kec-navy);
+}
+
+/* ==========================================================================
+   Stepper Indicator for Reset Password
+   ========================================================================== */
+.reset-steps {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 28px;
+}
+
+.step-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--kec-slate-400);
+}
+
+.step-item.active {
+  color: var(--kec-navy);
+}
+
+.step-item.completed {
+  color: var(--kec-success);
+}
+
+.step-num {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--kec-slate-200);
+  color: var(--kec-slate-600);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.step-item.active .step-num {
+  background: var(--kec-navy);
+  color: #FFFFFF;
+}
+
+.step-item.completed .step-num {
+  background: var(--kec-success);
+  color: #FFFFFF;
+}
+
+.step-divider {
+  width: 32px;
+  height: 2px;
+  background: var(--kec-slate-200);
+  margin: 0 10px;
+}
+
+/* ==========================================================================
+   Toast Notification Floating Alert
+   ========================================================================== */
+#toast-container {
+  position: fixed;
+  top: 24px;
+  right: 24px;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  pointer-events: none;
+}
+
+.toast {
+  pointer-events: auto;
+  min-width: 300px;
+  max-width: 420px;
+  padding: 14px 18px;
+  background: #FFFFFF;
+  border-radius: 12px;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid var(--kec-slate-200);
+  border-left: 4px solid var(--kec-navy);
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--kec-slate-800);
+  transform: translateX(120%);
+  opacity: 0;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s ease;
+}
+
+.toast.show {
+  transform: translateX(0);
+  opacity: 1;
+}
+
+.toast.success { border-left-color: var(--kec-success); }
+.toast.error { border-left-color: var(--kec-danger); }
+.toast.warning { border-left-color: var(--kec-warning); }
+.toast.info { border-left-color: var(--kec-navy); }
+
+.toast-icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.toast.success .toast-icon { color: var(--kec-success); }
+.toast.error .toast-icon { color: var(--kec-danger); }
+.toast.warning .toast-icon { color: var(--kec-warning); }
+.toast.info .toast-icon { color: var(--kec-navy); }
+
+.toast-message {
+  flex: 1;
+}
+
+.toast-close {
+  background: none;
+  border: none;
+  color: var(--kec-slate-400);
+  cursor: pointer;
+  padding: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  transition: color 0.15s ease;
+}
+
+.toast-close:hover {
+  color: var(--kec-slate-800);
+}
+
+/* ==========================================================================
+   Institutional Sleek Footer
+   ========================================================================== */
+.auth-footer {
+  text-align: center;
+  padding: 20px 24px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--kec-slate-400);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-top: 1px solid var(--kec-slate-200);
+  background: #FFFFFF;
+}
+
+.auth-footer a {
+  color: var(--kec-blue);
+  text-decoration: none;
+}
+
+.auth-footer a:hover {
+  color: var(--kec-navy);
+  text-decoration: underline;
+}
+
+/* ==========================================================================
+   Responsive Adjustments
+   ========================================================================== */
+@media (max-width: 640px) {
+  .auth-topbar {
+    padding: 12px 16px;
+  }
+  .brand-info h1 {
+    font-size: 15px;
+  }
+  .naac-badge {
+    display: none;
+  }
+  .card-header {
+    padding: 28px 20px 16px;
+  }
+  .card-body {
+    padding: 24px 20px;
+  }
+  .card-footer {
+    padding: 16px 20px;
+  }
+  .otp-container {
+    gap: 6px;
+  }
+  .otp-box-input {
+    width: 42px;
+    height: 50px;
+    font-size: 20px;
+  }
+  #toast-container {
+    top: 16px;
+    right: 16px;
+    left: 16px;
+  }
+  .toast {
+    min-width: unset;
+    width: 100%;
+  }
+}

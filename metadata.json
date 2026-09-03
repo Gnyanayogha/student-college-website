@@ -1,0 +1,6 @@
+{
+  "name": "Kongu Engineering College Portal",
+  "description": "Official Kongu Engineering College web portal with a secure full-stack authentication system, 6-digit email OTP verification, password hashing, and user dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

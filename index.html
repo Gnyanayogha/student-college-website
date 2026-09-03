@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kongu Engineering College Portal</title>
+    <meta name="description" content="Official Kongu Engineering College web portal with a secure full-stack authentication system, 6-digit email OTP verification, password hashing, and user dashboard." />
+    <meta property="og:title" content="Kongu Engineering College Portal" />
+    <meta property="og:description" content="Official Kongu Engineering College web portal with a secure full-stack authentication system, 6-digit email OTP verification, password hashing, and user dashboard." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <!-- Top Institutional Notification Bar -->
+    <div class="top-notice-bar" id="top-bar">
+      <div class="notice-inner">
+        <div class="notice-ticker">
+          <span class="notice-tag">Notice</span>
+          <span class="notice-text">🎓 Admissions Open 2026-27 for B.E. / B.Tech / M.E. / MBA / MCA Programs • Autonomous Institution</span>
+        </div>
+        <div class="notice-links">
+          <a href="https://www.kongu.ac.in" target="_blank" rel="noopener noreferrer">Main Portal</a>
+          <span>•</span>
+          <a href="/login.html">ERP Login</a>
+          <span>•</span>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- College Main Header -->
+    <header class="main-header" id="college-header">
+      <div class="header-container">
+        <a href="/index.html" class="college-brand">
+          <div class="college-crest-box">
+            <!-- Academic Crest Icon -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+              <path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"></path>
+            </svg>
+          </div>
+          <div class="college-titles">
+            <h1>KONGU ENGINEERING COLLEGE</h1>
+            <div class="sub-text">Autonomous Institution • Affiliated to Anna University • Estd. 1984</div>
+            <div class="accreditation">Accredited by NAAC with Highest 'A++' Grade • Approved by AICTE, New Delhi</div>
+          </div>
+        </a>
+
+        <div class="header-actions">
+          <a href="/login.html" class="btn-nav-outline" id="header-login-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"></path><polyline points="10 17 15 12 10 7"></polyline><line x1="15" y1="12" x2="3" y2="12"></line></svg>
+            Student Login
+          </a>
+          <a href="/signup.html" class="btn-nav-solid" id="header-signup-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><line x1="19" y1="8" x2="19" y2="14"></line><line x1="22" y1="11" x2="16" y2="11"></line></svg>
+            Create Account
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Navigation Bar -->
+    <nav class="main-navbar">
+      <div class="nav-container">
+        <ul class="nav-menu">
+          <li class="nav-item"><a href="/index.html" class="active">Home</a></li>
+          <li class="nav-item"><a href="#about">About KEC</a></li>
+          <li class="nav-item"><a href="#academics">Departments</a></li>
+          <li class="nav-item"><a href="#placements">Placements</a></li>
+          <li class="nav-item"><a href="#campus">Campus Life</a></li>
+          <li class="nav-item"><a href="#research">Research & Innovation</a></li>
+          <li class="nav-item"><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="/login.html" class="nav-portal-badge" id="nav-portal-btn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+          Academic Portal
+        </a>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="hero-overlay-grid"></div>
+      <div class="hero-container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            NAAC A++ Accredited Autonomous Engineering Institution
+          </div>
+          <h2 class="hero-title">
+            Transforming Minds, <span>Empowering Futures.</span>
+          </h2>
+          <p class="hero-desc">
+            Welcome to the official Kongu Engineering College web portal. Access your student academic records, course schedules, examination results, and online services through our verified student authentication portal.
+          </p>
+          <div class="hero-buttons">
+            <a href="/login.html" class="btn-hero-primary" id="hero-login-cta">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"></path><polyline points="10 17 15 12 10 7"></polyline><line x1="15" y1="12" x2="3" y2="12"></line></svg>
+              Student / Faculty Login
+            </a>
+            <a href="/signup.html" class="btn-hero-secondary" id="hero-signup-cta">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><line x1="19" y1="8" x2="19" y2="14"></line><line x1="22" y1="11" x2="16" y2="11"></line></svg>
+              Register New Account (OTP)
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Access Card -->
+        <div class="hero-card" id="quick-links-card">
+          <h3>Academic Services & Portals</h3>
+          <ul class="quick-links-list">
+            <li class="quick-link-item">
+              <a href="/login.html">
+                <span>🔐 Student ERP & Academic Portal</span>
+                <span>→</span>
+              </a>
+            </li>
+            <li class="quick-link-item">
+              <a href="/signup.html">
+                <span>📝 New Student Registration (Email OTP)</span>
+                <span>→</span>
+              </a>
+            </li>
+            <li class="quick-link-item">
+              <a href="/forgot-password.html">
+                <span>🔑 Password Recovery & Reset</span>
+                <span>→</span>
+              </a>
+            </li>
+            <li class="quick-link-item">
+              <a href="#academics">
+                <span>📚 Autonomous Curriculum & Syllabi</span>
+                <span>→</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Key Statistics -->
+    <section class="stats-section" id="stats">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-number">40+</div>
+          <div class="stat-label">Years of Academic Excellence</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">14</div>
+          <div class="stat-label">Undergraduate Engineering Disciplines</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">95%+</div>
+          <div class="stat-label">Placement Record Consistently</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">A++</div>
+          <div class="stat-label">NAAC Accreditation Highest Grade</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Academic Departments Section -->
+    <section class="section-wrapper" id="academics">
+      <div class="section-header">
+        <div class="section-tag">Programs Offered</div>
+        <h3 class="section-title">Academic Departments & Disciplines</h3>
+      </div>
+
+      <div class="dept-grid">
+        <div class="dept-card">
+          <div class="dept-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+          </div>
+          <h4 class="dept-title">Computer Science & Engineering</h4>
+          <p class="dept-desc">Specialized training in software engineering, algorithms, high-performance distributed computing, cloud technologies, and cybersecurity.</p>
+        </div>
+
+        <div class="dept-card">
+          <div class="dept-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a4 4 0 0 1 4 4v1a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4z"></path><path d="M16 11.37A4 4 0 1 1 12.63 8"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path></svg>
+          </div>
+          <h4 class="dept-title">AI & Machine Learning</h4>
+          <p class="dept-desc">Industry-grounded curriculum covering deep neural networks, computer vision, natural language processing, and generative models.</p>
+        </div>
+
+        <div class="dept-card">
+          <div class="dept-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path><path d="M2 12h20"></path></svg>
+          </div>
+          <h4 class="dept-title">Information Technology</h4>
+          <p class="dept-desc">Comprehensive study in enterprise systems architecture, mobile platforms, web engineering, DevOps, and database systems.</p>
+        </div>
+
+        <div class="dept-card">
+          <div class="dept-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 11a9 9 0 0 1 9 9"></path><path d="M4 4a16 16 0 0 1 16 16"></path><circle cx="5" cy="19" r="1"></circle></svg>
+          </div>
+          <h4 class="dept-title">Electronics & Communication</h4>
+          <p class="dept-desc">Advanced laboratories in VLSI chip design, embedded microcontrollers, 5G wireless communications, and optical signal processing.</p>
+        </div>
+
+        <div class="dept-card">
+          <div class="dept-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+          </div>
+          <h4 class="dept-title">Electrical & Electronics</h4>
+          <p class="dept-desc">Power systems engineering, smart grids, electric vehicle powertrains, industrial automation, and renewable energy systems.</p>
+        </div>
+
+        <div class="dept-card">
+          <div class="dept-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+          </div>
+          <h4 class="dept-title">Mechanical Engineering</h4>
+          <p class="dept-desc">CAD/CAM modeling, robotics & automation, finite element analysis, thermodynamics, and additive manufacturing facilities.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Institutional Footer -->
+    <footer class="main-footer" id="contact">
+      <div class="footer-container">
+        <div class="footer-col">
+          <h4>Kongu Engineering College</h4>
+          <p>
+            An Autonomous Institution Affiliated to Anna University, Chennai.<br>
+            Accredited by NAAC with highest 'A++' Grade & NBA Accredited Programs.
+          </p>
+          <p>
+            <strong>Campus Address:</strong><br>
+            Perundurai, Erode - 638 060, Tamil Nadu, India.
+          </p>
+          <p>
+            <strong>Phone:</strong> 04294 - 226555, 226666<br>
+            <strong>Email:</strong> principal@kongu.ac.in
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="/login.html">Student ERP Login</a></li>
+            <li><a href="/signup.html">New Account Registration</a></li>
+            <li><a href="/forgot-password.html">Forgot Password</a></li>
+            <li><a href="https://www.kongu.ac.in" target="_blank" rel="noopener noreferrer">College Main Website</a></li>
+            <li><a href="#academics">Academic Curriculum</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Academic Portals</h4>
+          <ul>
+            <li><a href="/login.html">Examination Cell</a></li>
+            <li><a href="/login.html">Placement Cell</a></li>
+            <li><a href="/login.html">Digital Library Portal</a></li>
+            <li><a href="/login.html">Hostel Management</a></li>
+            <li><a href="/login.html">Alumni Network</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Secure Verification</h4>
+          <p>
+            All online accounts are secured with server-side 6-digit email OTP verification, cryptographic password hashing, and tokenized sessions.
+          </p>
+          <a href="/signup.html" class="btn-nav-solid" style="margin-top: 10px; display: inline-flex;">
+            Register Student Account
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2026 Kongu Engineering College (Autonomous). All Rights Reserved.</div>
+        <div>Motto: Learn, Leap, Lead • Duty, Devotion, Dedication</div>
+      </div>
+    </footer>
+  </body>
+</html>
