@@ -32,8 +32,14 @@ B.Tech Information Technology
 Developed as a student project.
 ## Screenshots
 
+### Home Page
+![College Website Home Page](project%20home%20page.png)
+
+### Departments Page
+![Academic Departments](project%20homepage%202.png)
+
 ### Login Page
-![Login Page](project%20Login%20portal.png)
+![Student Login](project%20Login%20portal.png)
 
 ### Signup Page
-![Signup Page](project%20create%20account%20portal.png)
+![Create Account](project%20create%20account%20portal.png)
