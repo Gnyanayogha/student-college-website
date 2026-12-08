@@ -227,6 +227,13 @@ app.post('/api/auth/resend-otp', async (req: Request, res: Response): Promise<vo
       purpose: validPurpose,
       recipientName: record.tempUserData?.fullName,
     });
+    if (!delivery.success) {
+  res.status(502).json({
+    success: false,
+    message: 'Unable to resend OTP email. Please try again later.',
+  });
+  return;
+}
 
     res.json({
       success: true,
