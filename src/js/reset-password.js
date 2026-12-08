@@ -2,7 +2,7 @@
  * Kongu Engineering College - Reset Password Final Step Controller (reset-password.js)
  */
 
-import { apiCall, showToast, setupPasswordToggle } from './Auth.js';
+import { apiCall, showToast, setupPasswordToggle } from './auth.js';
 
 document.addEventListener('DOMContentLoaded', () => {
   const urlParams = new URLSearchParams(window.location.search);
