@@ -268,6 +268,13 @@ app.post('/api/auth/login', (req: Request, res: Response): void => {
       sameSite: 'lax',
       maxAge,
     });
+    if (!delivery.success) {
+  res.status(502).json({
+    success: false,
+    message: 'Unable to resend OTP email. Please try again later.',
+  });
+  return;
+}
 
     res.json({
       success: true,
