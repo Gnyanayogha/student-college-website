@@ -249,7 +249,7 @@ Kongu Engineering College Website`;
   console.log('------------------------------------------------------------');
 
   return {
-    success: true,
+    success: false,
     provider: 'development_logger',
     details: 'OTP generated and logged to server console. Provide RESEND_API_KEY for live delivery.',
   };
