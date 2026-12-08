@@ -43,3 +43,7 @@ Developed as a student project.
 
 ### Signup Page
 ![Create Account](project%20create%20account%20portal.png)
+
+## 🌐 Live Demo
+
+[Click here to view the Kongu Engineering College Portal](https://ai.studio/apps/24fa075b-924b-43e1-872e-6d09a468d494)
