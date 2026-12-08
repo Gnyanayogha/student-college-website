@@ -2,7 +2,7 @@
  * Kongu Engineering College - Signup Controller (signup.js)
  */
 
-import { apiCall, showToast, setupPasswordToggle } from './auth.js';
+import { apiCall, showToast, setupPasswordToggle } from './js/Auth.js';
 
 document.addEventListener('DOMContentLoaded', () => {
   const form = document.getElementById('signup-form');
