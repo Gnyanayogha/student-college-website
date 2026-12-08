@@ -30,3 +30,10 @@ B.Tech Information Technology
 
 ## Project Status
 Developed as a student project.
+## Screenshots
+
+### Login Page
+![Login Page](project%20Login%20portal.png)
+
+### Signup Page
+![Signup Page](project%20create%20account%20portal.png)
