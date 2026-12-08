@@ -12,11 +12,12 @@ This project aims to provide a simple website interface for college-related acti
 - TypeScript
 
 ## Project Structure
-- `css/` – Stylesheets
-- `js/` – JavaScript files
-- `public/` – Public assets
-- `server/` – Server-side files
-- `src/` – Source code
+src/css/ – Stylesheets
+src/js/ – JavaScript files
+src/ – React and TypeScript source files
+public/ – Public assets
+server/ – Backend services
+docs/screenshots/ – Project screenshots
 
 ## Features
 - Login page
