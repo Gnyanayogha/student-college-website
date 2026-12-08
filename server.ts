@@ -372,15 +372,18 @@ app.post('/api/auth/send-reset-otp', async (req: Request, res: Response): Promis
     const { otp } = AuthService.createForgotPasswordOtp(cleanEmail);
 
     // Send real email
-      if (!delivery.success) {
+   const delivery=await sendOtpEmail({toEmail:cleanEmail,
+     otp,
+     purpose:'forgot_password
+     recipientName:user.fullName,                          
+    });
+    if (!delivery.success) {
   res.status(502).json({
     success: false,
-    message: 'Unable to send OTP email. Please try again later.',
+    message: 'Unable to send password reset email. Please try again later.',
   });
   return;
 }
-    });
-
     res.json({
       success: true,
       message: 'Password reset OTP has been dispatched to your email address.',
