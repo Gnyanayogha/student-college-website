@@ -367,7 +367,7 @@ export const AuthService = {
   /**
    * Authenticate user login
    */
-  login(email: string, password: string): {
+  login(email: string, password: string,rememberMe: boolean=false):{
     success: boolean;
     message: string;
     token?: string;
