@@ -395,9 +395,12 @@ export const AuthService = {
       return { success: false, message: 'Your email address is not verified yet. Please verify first.' };
     }
 
-    // Create session token (valid for 7 days)
-    const token = crypto.randomBytes(36).toString('hex');
-    const expiresAt = Date.now() + 7 * 24 * 60 * 60 * 1000;
+    // Create session token based on Remember Me
+const token = crypto.randomBytes(36).toString('hex');
+const sessionDuration = rememberMe
+  ? 30 * 24 * 60 * 60 * 1000
+  : 24 * 60 * 60 * 1000;
+const expiresAt = Date.now() + sessionDuration;
 
     sessionStore.set(token, {
       token,
